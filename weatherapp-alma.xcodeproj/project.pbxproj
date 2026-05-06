@@ -1,0 +1,689 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CC000001CC000001CC000001 /* WeatherData.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001BB000001BB000001 /* WeatherData.swift */; };
+		CC000002CC000002CC000002 /* ForecastDay.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000002BB000002BB000002 /* ForecastDay.swift */; };
+		CC000003CC000003CC000003 /* City.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000003BB000003BB000003 /* City.swift */; };
+		CC000004CC000004CC000004 /* WeatherViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000004BB000004BB000004 /* WeatherViewModel.swift */; };
+		CC000005CC000005CC000005 /* CurrentWeatherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000005BB000005BB000005 /* CurrentWeatherView.swift */; };
+		CC000006CC000006CC000006 /* ForecastView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000006BB000006BB000006 /* ForecastView.swift */; };
+		CC000007CC000007CC000007 /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000007BB000007BB000007 /* SearchView.swift */; };
+		CC000008CC000008CC000008 /* FavoritesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000008BB000008BB000008 /* FavoritesView.swift */; };
+		CC000009CC000009CC000009 /* WeatherService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000009BB000009BB000009 /* WeatherService.swift */; };
+		CC00000ACC00000ACC00000A /* WeatherConditionHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000ABB00000ABB00000A /* WeatherConditionHelper.swift */; };
+		CC00000BCC00000BCC00000B /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000BBB00000BBB00000B /* LocationManager.swift */; };
+		D34ABA502FA5AE9C0002AF35 /* weatherapp_almaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D34ABA4F2FA5AE9C0002AF35 /* weatherapp_almaApp.swift */; };
+		D34ABA522FA5AE9C0002AF35 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D34ABA512FA5AE9C0002AF35 /* ContentView.swift */; };
+		D34ABA542FA5AE9E0002AF35 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D34ABA532FA5AE9E0002AF35 /* Assets.xcassets */; };
+		D34ABA572FA5AE9E0002AF35 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D34ABA562FA5AE9E0002AF35 /* Preview Assets.xcassets */; };
+		D34ABA592FA5AE9E0002AF35 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = D34ABA582FA5AE9E0002AF35 /* Persistence.swift */; };
+		D34ABA662FA5AE9E0002AF35 /* weatherapp_almaTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D34ABA652FA5AE9E0002AF35 /* weatherapp_almaTests.swift */; };
+		D34ABA702FA5AE9E0002AF35 /* weatherapp_almaUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D34ABA6F2FA5AE9E0002AF35 /* weatherapp_almaUITests.swift */; };
+		D34ABA722FA5AE9E0002AF35 /* weatherapp_almaUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D34ABA712FA5AE9E0002AF35 /* weatherapp_almaUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D34ABA622FA5AE9E0002AF35 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D34ABA442FA5AE9C0002AF35 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D34ABA4B2FA5AE9C0002AF35;
+			remoteInfo = "weatherapp-alma";
+		};
+		D34ABA6C2FA5AE9E0002AF35 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D34ABA442FA5AE9C0002AF35 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D34ABA4B2FA5AE9C0002AF35;
+			remoteInfo = "weatherapp-alma";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		BB000001BB000001BB000001 /* WeatherData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherData.swift; sourceTree = "<group>"; };
+		BB000002BB000002BB000002 /* ForecastDay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastDay.swift; sourceTree = "<group>"; };
+		BB000003BB000003BB000003 /* City.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = City.swift; sourceTree = "<group>"; };
+		BB000004BB000004BB000004 /* WeatherViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherViewModel.swift; sourceTree = "<group>"; };
+		BB000005BB000005BB000005 /* CurrentWeatherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrentWeatherView.swift; sourceTree = "<group>"; };
+		BB000006BB000006BB000006 /* ForecastView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastView.swift; sourceTree = "<group>"; };
+		BB000007BB000007BB000007 /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		BB000008BB000008BB000008 /* FavoritesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesView.swift; sourceTree = "<group>"; };
+		BB000009BB000009BB000009 /* WeatherService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherService.swift; sourceTree = "<group>"; };
+		BB00000ABB00000ABB00000A /* WeatherConditionHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherConditionHelper.swift; sourceTree = "<group>"; };
+		BB00000BBB00000BBB00000B /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
+		D34ABA4C2FA5AE9C0002AF35 /* weatherapp-alma.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "weatherapp-alma.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D34ABA4F2FA5AE9C0002AF35 /* weatherapp_almaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = weatherapp_almaApp.swift; sourceTree = "<group>"; };
+		D34ABA512FA5AE9C0002AF35 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D34ABA532FA5AE9E0002AF35 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D34ABA562FA5AE9E0002AF35 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		D34ABA582FA5AE9E0002AF35 /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		D34ABA5B2FA5AE9E0002AF35 /* weatherapp_alma.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = weatherapp_alma.xcdatamodel; sourceTree = "<group>"; };
+		D34ABA612FA5AE9E0002AF35 /* weatherapp-almaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "weatherapp-almaTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D34ABA652FA5AE9E0002AF35 /* weatherapp_almaTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = weatherapp_almaTests.swift; sourceTree = "<group>"; };
+		D34ABA6B2FA5AE9E0002AF35 /* weatherapp-almaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "weatherapp-almaUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D34ABA6F2FA5AE9E0002AF35 /* weatherapp_almaUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = weatherapp_almaUITests.swift; sourceTree = "<group>"; };
+		D34ABA712FA5AE9E0002AF35 /* weatherapp_almaUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = weatherapp_almaUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D34ABA492FA5AE9C0002AF35 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D34ABA5E2FA5AE9E0002AF35 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D34ABA682FA5AE9E0002AF35 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA000001AA000001AA000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BB000001BB000001BB000001 /* WeatherData.swift */,
+				BB000002BB000002BB000002 /* ForecastDay.swift */,
+				BB000003BB000003BB000003 /* City.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AA000002AA000002AA000002 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				BB000004BB000004BB000004 /* WeatherViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		AA000003AA000003AA000003 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BB000005BB000005BB000005 /* CurrentWeatherView.swift */,
+				BB000006BB000006BB000006 /* ForecastView.swift */,
+				BB000007BB000007BB000007 /* SearchView.swift */,
+				BB000008BB000008BB000008 /* FavoritesView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AA000004AA000004AA000004 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BB000009BB000009BB000009 /* WeatherService.swift */,
+				BB00000BBB00000BBB00000B /* LocationManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AA000005AA000005AA000005 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				BB00000ABB00000ABB00000A /* WeatherConditionHelper.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		D34ABA432FA5AE9C0002AF35 = {
+			isa = PBXGroup;
+			children = (
+				D34ABA4E2FA5AE9C0002AF35 /* weatherapp-alma */,
+				D34ABA642FA5AE9E0002AF35 /* weatherapp-almaTests */,
+				D34ABA6E2FA5AE9E0002AF35 /* weatherapp-almaUITests */,
+				D34ABA4D2FA5AE9C0002AF35 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D34ABA4D2FA5AE9C0002AF35 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D34ABA4C2FA5AE9C0002AF35 /* weatherapp-alma.app */,
+				D34ABA612FA5AE9E0002AF35 /* weatherapp-almaTests.xctest */,
+				D34ABA6B2FA5AE9E0002AF35 /* weatherapp-almaUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D34ABA4E2FA5AE9C0002AF35 /* weatherapp-alma */ = {
+			isa = PBXGroup;
+			children = (
+				D34ABA4F2FA5AE9C0002AF35 /* weatherapp_almaApp.swift */,
+				D34ABA512FA5AE9C0002AF35 /* ContentView.swift */,
+				AA000001AA000001AA000001 /* Models */,
+				AA000002AA000002AA000002 /* ViewModels */,
+				AA000003AA000003AA000003 /* Views */,
+				AA000004AA000004AA000004 /* Services */,
+				AA000005AA000005AA000005 /* Helpers */,
+				D34ABA532FA5AE9E0002AF35 /* Assets.xcassets */,
+				D34ABA582FA5AE9E0002AF35 /* Persistence.swift */,
+				D34ABA5A2FA5AE9E0002AF35 /* weatherapp_alma.xcdatamodeld */,
+				D34ABA552FA5AE9E0002AF35 /* Preview Content */,
+			);
+			path = "weatherapp-alma";
+			sourceTree = "<group>";
+		};
+		D34ABA552FA5AE9E0002AF35 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				D34ABA562FA5AE9E0002AF35 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		D34ABA642FA5AE9E0002AF35 /* weatherapp-almaTests */ = {
+			isa = PBXGroup;
+			children = (
+				D34ABA652FA5AE9E0002AF35 /* weatherapp_almaTests.swift */,
+			);
+			path = "weatherapp-almaTests";
+			sourceTree = "<group>";
+		};
+		D34ABA6E2FA5AE9E0002AF35 /* weatherapp-almaUITests */ = {
+			isa = PBXGroup;
+			children = (
+				D34ABA6F2FA5AE9E0002AF35 /* weatherapp_almaUITests.swift */,
+				D34ABA712FA5AE9E0002AF35 /* weatherapp_almaUITestsLaunchTests.swift */,
+			);
+			path = "weatherapp-almaUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D34ABA4B2FA5AE9C0002AF35 /* weatherapp-alma */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D34ABA752FA5AE9E0002AF35 /* Build configuration list for PBXNativeTarget "weatherapp-alma" */;
+			buildPhases = (
+				D34ABA482FA5AE9C0002AF35 /* Sources */,
+				D34ABA492FA5AE9C0002AF35 /* Frameworks */,
+				D34ABA4A2FA5AE9C0002AF35 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "weatherapp-alma";
+			productName = "weatherapp-alma";
+			productReference = D34ABA4C2FA5AE9C0002AF35 /* weatherapp-alma.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D34ABA602FA5AE9E0002AF35 /* weatherapp-almaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D34ABA782FA5AE9E0002AF35 /* Build configuration list for PBXNativeTarget "weatherapp-almaTests" */;
+			buildPhases = (
+				D34ABA5D2FA5AE9E0002AF35 /* Sources */,
+				D34ABA5E2FA5AE9E0002AF35 /* Frameworks */,
+				D34ABA5F2FA5AE9E0002AF35 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D34ABA632FA5AE9E0002AF35 /* PBXTargetDependency */,
+			);
+			name = "weatherapp-almaTests";
+			productName = "weatherapp-almaTests";
+			productReference = D34ABA612FA5AE9E0002AF35 /* weatherapp-almaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D34ABA6A2FA5AE9E0002AF35 /* weatherapp-almaUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D34ABA7B2FA5AE9E0002AF35 /* Build configuration list for PBXNativeTarget "weatherapp-almaUITests" */;
+			buildPhases = (
+				D34ABA672FA5AE9E0002AF35 /* Sources */,
+				D34ABA682FA5AE9E0002AF35 /* Frameworks */,
+				D34ABA692FA5AE9E0002AF35 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D34ABA6D2FA5AE9E0002AF35 /* PBXTargetDependency */,
+			);
+			name = "weatherapp-almaUITests";
+			productName = "weatherapp-almaUITests";
+			productReference = D34ABA6B2FA5AE9E0002AF35 /* weatherapp-almaUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D34ABA442FA5AE9C0002AF35 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1430;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					D34ABA4B2FA5AE9C0002AF35 = {
+						CreatedOnToolsVersion = 14.3.1;
+					};
+					D34ABA602FA5AE9E0002AF35 = {
+						CreatedOnToolsVersion = 14.3.1;
+						TestTargetID = D34ABA4B2FA5AE9C0002AF35;
+					};
+					D34ABA6A2FA5AE9E0002AF35 = {
+						CreatedOnToolsVersion = 14.3.1;
+						TestTargetID = D34ABA4B2FA5AE9C0002AF35;
+					};
+				};
+			};
+			buildConfigurationList = D34ABA472FA5AE9C0002AF35 /* Build configuration list for PBXProject "weatherapp-alma" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D34ABA432FA5AE9C0002AF35;
+			productRefGroup = D34ABA4D2FA5AE9C0002AF35 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D34ABA4B2FA5AE9C0002AF35 /* weatherapp-alma */,
+				D34ABA602FA5AE9E0002AF35 /* weatherapp-almaTests */,
+				D34ABA6A2FA5AE9E0002AF35 /* weatherapp-almaUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D34ABA4A2FA5AE9C0002AF35 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D34ABA572FA5AE9E0002AF35 /* Preview Assets.xcassets in Resources */,
+				D34ABA542FA5AE9E0002AF35 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D34ABA5F2FA5AE9E0002AF35 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D34ABA692FA5AE9E0002AF35 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D34ABA482FA5AE9C0002AF35 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D34ABA592FA5AE9E0002AF35 /* Persistence.swift in Sources */,
+				D34ABA522FA5AE9C0002AF35 /* ContentView.swift in Sources */,
+				D34ABA502FA5AE9C0002AF35 /* weatherapp_almaApp.swift in Sources */,
+				CC000001CC000001CC000001 /* WeatherData.swift in Sources */,
+				CC000002CC000002CC000002 /* ForecastDay.swift in Sources */,
+				CC000003CC000003CC000003 /* City.swift in Sources */,
+				CC000004CC000004CC000004 /* WeatherViewModel.swift in Sources */,
+				CC000005CC000005CC000005 /* CurrentWeatherView.swift in Sources */,
+				CC000006CC000006CC000006 /* ForecastView.swift in Sources */,
+				CC000007CC000007CC000007 /* SearchView.swift in Sources */,
+				CC000008CC000008CC000008 /* FavoritesView.swift in Sources */,
+				CC000009CC000009CC000009 /* WeatherService.swift in Sources */,
+				CC00000ACC00000ACC00000A /* WeatherConditionHelper.swift in Sources */,
+				CC00000BCC00000BCC00000B /* LocationManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D34ABA5D2FA5AE9E0002AF35 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D34ABA662FA5AE9E0002AF35 /* weatherapp_almaTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D34ABA672FA5AE9E0002AF35 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D34ABA722FA5AE9E0002AF35 /* weatherapp_almaUITestsLaunchTests.swift in Sources */,
+				D34ABA702FA5AE9E0002AF35 /* weatherapp_almaUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D34ABA632FA5AE9E0002AF35 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D34ABA4B2FA5AE9C0002AF35 /* weatherapp-alma */;
+			targetProxy = D34ABA622FA5AE9E0002AF35 /* PBXContainerItemProxy */;
+		};
+		D34ABA6D2FA5AE9E0002AF35 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D34ABA4B2FA5AE9C0002AF35 /* weatherapp-alma */;
+			targetProxy = D34ABA6C2FA5AE9E0002AF35 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D34ABA732FA5AE9E0002AF35 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D34ABA742FA5AE9E0002AF35 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D34ABA762FA5AE9E0002AF35 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"weatherapp-alma/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "WeatherMate uses your location to show current weather conditions.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "njxzc.edu.cn.weatherapp-alma";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D34ABA772FA5AE9E0002AF35 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"weatherapp-alma/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "WeatherMate uses your location to show current weather conditions.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "njxzc.edu.cn.weatherapp-alma";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D34ABA792FA5AE9E0002AF35 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "njxzc.edu.cn.weatherapp-almaTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/weatherapp-alma.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/weatherapp-alma";
+			};
+			name = Debug;
+		};
+		D34ABA7A2FA5AE9E0002AF35 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "njxzc.edu.cn.weatherapp-almaTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/weatherapp-alma.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/weatherapp-alma";
+			};
+			name = Release;
+		};
+		D34ABA7C2FA5AE9E0002AF35 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "njxzc.edu.cn.weatherapp-almaUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "weatherapp-alma";
+			};
+			name = Debug;
+		};
+		D34ABA7D2FA5AE9E0002AF35 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "njxzc.edu.cn.weatherapp-almaUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "weatherapp-alma";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D34ABA472FA5AE9C0002AF35 /* Build configuration list for PBXProject "weatherapp-alma" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D34ABA732FA5AE9E0002AF35 /* Debug */,
+				D34ABA742FA5AE9E0002AF35 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D34ABA752FA5AE9E0002AF35 /* Build configuration list for PBXNativeTarget "weatherapp-alma" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D34ABA762FA5AE9E0002AF35 /* Debug */,
+				D34ABA772FA5AE9E0002AF35 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D34ABA782FA5AE9E0002AF35 /* Build configuration list for PBXNativeTarget "weatherapp-almaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D34ABA792FA5AE9E0002AF35 /* Debug */,
+				D34ABA7A2FA5AE9E0002AF35 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D34ABA7B2FA5AE9E0002AF35 /* Build configuration list for PBXNativeTarget "weatherapp-almaUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D34ABA7C2FA5AE9E0002AF35 /* Debug */,
+				D34ABA7D2FA5AE9E0002AF35 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		D34ABA5A2FA5AE9E0002AF35 /* weatherapp_alma.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				D34ABA5B2FA5AE9E0002AF35 /* weatherapp_alma.xcdatamodel */,
+			);
+			currentVersion = D34ABA5B2FA5AE9E0002AF35 /* weatherapp_alma.xcdatamodel */;
+			path = weatherapp_alma.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = D34ABA442FA5AE9C0002AF35 /* Project object */;
+}
